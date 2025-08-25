@@ -1,0 +1,39 @@
+.nav-link {
+    color: white;
+    font-family: 'Rajdhani', Helvetica, Arial, Lucida, sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #000;
+}
+
+/* Sticky header */
+#sticky-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+
+#top-header img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.home {
+    color: white;
+}
+
+h1 {
+    font-family: 'Rajdhani', Helvetica, Arial, Lucida, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #121212;
+    color: #f0f0f0;
+  }
+}

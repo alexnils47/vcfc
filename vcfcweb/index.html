@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Växjö City FC</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--HEADER BANNER-->    
+    <header id="top-header">
+        <img src="images/vcfcbanner.jpg" alt="vcfcbanner" class="w-100">
+    </header>    
+<!--STICKY HEADER WITH NAVBAR-->
+    <header id="sticky-header" class="bg-dark text-white d-flex align-items-center py-2 px-3" style="display:none;">
+        <img src="images/34015.png" class="logo me-2" style="width:50px;">
+        <h1 class="mb-0 me-3" style="font-size:1.25rem;"><a class="nav-link" href="index.html">VÄXJÖ CITY FC</a></h1>
+            <nav class="navbar navbar-expand-sm navbar-dark ms-auto">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Hem</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Trupp</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Matcher</a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="#">Spelschema & Tabell</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#">Livestream</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#">Matchdagsinfo</a>
+                                </li>
+                            </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Föreningen</a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="#">Historia</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#">Styrelsen</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#">Medlemskap</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#">Sponsorer</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#">Kontakt</a>
+                                </li>
+                            </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Galleri</a>
+                    </li>
+                </ul>
+            </nav>
+    </header>
+<!--CONTENT-->    
+    <br>
+    <div class="row">
+        <div class="container text-center my-2">
+            <h1>Nästa match</h1>
+            
+        </div>
+        <div class="container text-center my-5">
+            <h1>Föregående match</h1>
+            
+        </div>
+        <div class="text-center">
+            <h1>Nyheter</h1>
+            <p>hej</p>
+        </div>
+    </div>
+
+
+<!--SCRIPTS-->
+    <script>    const topHeader = document.getElementById("top-header");
+                const stickyHeader = document.getElementById("sticky-header");
+            window.addEventListener("scroll", function() {
+                if (window.scrollY >= topHeader.offsetHeight) {
+                    stickyHeader.style.display = "flex";
+                } 
+                else {
+                    stickyHeader.style.display = "none";
+                }
+            });
+    </script>
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
